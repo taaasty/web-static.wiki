@@ -5,4 +5,4 @@
 
 ## html
 
-* `popup-enabled` -> `not-scrollable`
+* `popup-enabled` (old) -> `not-scrollable` (new)
