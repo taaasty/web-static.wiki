@@ -1,1 +1,2 @@
 * `not-logged`
+* `popup-enabled`
