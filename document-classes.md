@@ -1,6 +1,8 @@
 ## body
 
 * `not-logged`
-* `popup-enabled`
+
 
 ## html
+
+* `popup-enabled` -> * `not-scrollable`
