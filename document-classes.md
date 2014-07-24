@@ -22,8 +22,8 @@
 * `tlog-headercolor-blackonwhite` -> `design-headercolor-blackonwhite` - чёрный текст заголовка тлога на белой подложке
 * `tlog-headercolor-whiteonblack` -> `design-headercolor-whiteonblack` - белый текст заголовка тлога на чёрной подложке
 
-* `tlog-mode-full` -> page-mode-full- полный режим отображения страницы в редакторе (с шапкой, пользовательским фоном)
-* `tlog-mode-minimal` -> page-mode-minimal - минималистичный режим отображения страницы в редакторе (на белом фоне)
+* `tlog-mode-full` -> `page-mode-full`- полный режим отображения страницы в редакторе (с шапкой, пользовательским фоном)
+* `tlog-mode-minimal` -> `page-mode-minimal` - минималистичный режим отображения страницы в редакторе (на белом фоне)
 
 * `layout--feed` - страницы прямого эфира, анонимок, друзей
 * `layout--tlog` - страница тлога пользователя
@@ -33,5 +33,5 @@
 ## html
 
 * `shellbox-enabled` - активен shellbox
-* `popup-enabled` - активен попап (для попапов, которые с подложкой popup-container, нужно дополнительно выставлять класс not-scrollable)
+* `popup-enabled` - активен попап (для попапов, которые с подложкой popup-container, нужно дополнительно выставлять класс `not-scrollable`)
 * `guide-popup-enabled` - активен гайд
