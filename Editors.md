@@ -3,6 +3,7 @@
 * Medium.js - http://jakiestfu.github.io/Medium.js/docs/
 * zenpen - http://www.zenpen.io/
 * pen (умеет markdown) - http://sofish.github.io/pen/
+* hackpad - https://hackpad.com/
 
 
 Обзоры:
