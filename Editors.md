@@ -4,6 +4,8 @@
 * zenpen - http://www.zenpen.io/
 * pen (умеет markdown) - http://sofish.github.io/pen/
 * hackpad - https://hackpad.com/
+* http://guardian.github.io/scribe/
+* http://imperavi.com/redactor/
 
 
 Обзоры:
